@@ -61,7 +61,7 @@ function Header() {
   const [open, setOpen] = useState(false)
   const links = [['Home', '/'], ['About', '/about'], ['Products', '/products'], ['Packaging', '/packaging'], ['Contact Us', '/contact']]
   return <header className="site-header">
-    <Link className="brand" to="/" onClick={() => setOpen(false)} aria-label="Tulaja home"><span className="brand-mark"><img src="/tulaga-logo.jpeg" alt="" /></span><span className="brand-word">Tulaja</span></Link>
+    <Link className="brand" to="/" onClick={() => setOpen(false)} aria-label="Tulaja home"><span className="brand-mark"><img src="/tulaja-logo.svg" alt="" /></span><span className="brand-word">Tulaja</span></Link>
     <nav className={`main-nav ${open ? 'open' : ''}`} aria-label="Main navigation">{links.map(([label, url]) => <NavLink key={label} to={url} onClick={() => setOpen(false)} end={url === '/'}>{label}</NavLink>)}</nav>
     <Link className="quote-btn" to="/contact">Request Quote <ArrowUpRight className="arrow-up" size={13} /></Link>
     <button className="mobile-menu" onClick={() => setOpen(!open)} aria-label={open ? 'Close menu' : 'Open menu'}>{open ? <X size={20} /> : <Menu size={20} />}</button>
@@ -69,7 +69,7 @@ function Header() {
 }
 
 function Footer() {
-  return <footer className="footer"><div className="footer-grid"><div className="footer-about"><Link to="/" className="brand"><span className="brand-mark"><img src="/tulaga-logo.jpeg" alt="" /></span><span className="brand-word">Tulaja</span></Link><p>Manufacturer cum merchant exporter of authentic Indian spices, herbs, grains, pulses, and private-label groceries serving 32+ countries worldwide.</p></div><div><b>QUICK LINKS</b><Link to="/">Home</Link><Link to="/about">About Us</Link><Link to="/products">Products</Link><Link to="/packaging">Packaging</Link><Link to="/contact">Contact Us</Link></div><div><b>PRODUCT VERTICALS</b><Link to="/products">Whole &amp; Ground Spices</Link><Link to="/products">Cereals, Pulses &amp; Lentils</Link><Link to="/products">Dry Fruits, Nuts &amp; Herbs</Link><Link to="/products">Cold-Pressed Oils &amp; Flours</Link><Link to="/packaging">Private Label &amp; Bulk Packs</Link></div><div className="footer-office"><b>EXPORT OFFICE</b><span>412 Spice Trade Center, Vashi,<br />Navi Mumbai – 400703,<br />Maharashtra, India</span><span>Mon – Sat: 9:00 AM – 6:00 PM IST</span><a href="tel:+912248903210">+91 22 4890 3210</a><a href="mailto:exports@tulaja.com">exports@tulaja.com</a></div></div><div className="footer-bottom"><span>Copyright © 2026 Tulaja Exports. All Rights Reserved.</span><div><a href="#terms">Terms &amp; Conditions</a><a href="#privacy">Privacy Policy</a></div></div></footer>
+  return <footer className="footer"><div className="footer-grid"><div className="footer-about"><Link to="/" className="brand"><span className="brand-mark"><img src="/tulaja-logo.svg" alt="" /></span><span className="brand-word">Tulaja</span></Link><p>Manufacturer cum merchant exporter of authentic Indian spices, herbs, grains, pulses, and private-label groceries serving 32+ countries worldwide.</p></div><div><b>QUICK LINKS</b><Link to="/">Home</Link><Link to="/about">About Us</Link><Link to="/products">Products</Link><Link to="/packaging">Packaging</Link><Link to="/contact">Contact Us</Link></div><div><b>PRODUCT VERTICALS</b><Link to="/products">Whole &amp; Ground Spices</Link><Link to="/products">Cereals, Pulses &amp; Lentils</Link><Link to="/products">Dry Fruits, Nuts &amp; Herbs</Link><Link to="/products">Cold-Pressed Oils &amp; Flours</Link><Link to="/packaging">Private Label &amp; Bulk Packs</Link></div><div className="footer-office"><b>EXPORT OFFICE</b><span>412 Spice Trade Center, Vashi,<br />Navi Mumbai – 400703,<br />Maharashtra, India</span><span>Mon – Sat: 9:00 AM – 6:00 PM IST</span><a href="tel:+912248903210">+91 22 4890 3210</a><a href="mailto:exports@tulaja.com">exports@tulaja.com</a></div></div><div className="footer-bottom"><span>Copyright © 2026 Tulaja Exports. All Rights Reserved.</span><div><a href="#terms">Terms &amp; Conditions</a><a href="#privacy">Privacy Policy</a></div></div></footer>
 }
 
 function Eyebrow({ children, light = false }: { children: string; light?: boolean }) { return <span className={`eyebrow ${light ? 'light' : ''}`}><i />{children}</span> }
@@ -310,3 +310,4 @@ function AppRoutes() {
 }
 
 export default function App() { return <BrowserRouter><AppRoutes /></BrowserRouter> }
+
